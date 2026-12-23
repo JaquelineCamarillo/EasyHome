@@ -8,7 +8,7 @@
     "test": "jest --runInBand"
   },
   "dependencies": {
-    "firebase-admin": "^14.5.1"
+    "firebase-admin": "^14.7.0"
   },
   "devDependencies": {
     "jest": "^30.5.2"
